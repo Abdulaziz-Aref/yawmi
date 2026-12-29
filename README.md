@@ -17,7 +17,7 @@
 
 ## التركيب
 
-1. نزّل [yawmi-skill.zip](https://github.com/Abdulaziz-Aref/yawmi/releases/latest/download/yawmi-skill.zip)، ولا تفك الضغط.
+1. نزّل [yawmi-skill.zip](https://github.com/Abdulaziz-Aref/yawmi/raw/main/yawmi-skill.zip)، ولا تفك الضغط.
 2. في كلود، افتح Plugins، ثم Add، ثم Upload plugin، وارفع الملف.
 3. اكتب لكلود: **«سوّ لي يومي»**، وقول وش عندك اليوم وبكرة وكل يوم.
 
