@@ -1,6 +1,6 @@
 ---
 name: yawmi
-description: Turn a messy brain dump about someone's day into يومي (Yawmi), an interactive Arabic task app they open and tick off, with checklists inside tasks and results for the day, week and month. Use it when a person unloads what they have to do, says their head is full, or asks to organise their day. Triggers include يومي, رتب يومي, سوّ لي يومي, راسي زحمة, عندي مهام كثيرة, فضفض, "yawmi", "plan my day" and "make me a task app". Also use it to add tasks to a Yawmi app made earlier.
+description: Turn a messy brain dump about someone's day into يومي (Yawmi), an interactive Arabic task app they open and tick off, with checklists inside tasks and results for the day, week and month. Use it when a person unloads what they have to do, says their head is full, or asks to organise their day. Triggers include يومي, افتح لي يومي, رتب يومي, سوّ لي يومي, راسي زحمة, عندي مهام كثيرة, فضفض, "yawmi", "plan my day" and "make me a task app". Also use it to add tasks to a Yawmi app made earlier.
 ---
 
 # يومي (Yawmi)
@@ -11,7 +11,7 @@ Speak the person's language and dialect. Keep replies short.
 
 ## 1. Get the dump
 
-If they have already said what they have to do, start. Do not ask whether they want it organised. If they gave nothing yet, ask one question: «وش عندك اليوم؟ قولها كلها، ملخبطة عادي».
+If they have already said what they have to do, start. Do not ask whether they want it organised. If they only ask to open it («افتح لي يومي», «سوّ لي يومي») and named no tasks, do not ask anything: make the app now with no tasks (step 3), and tell them to write or say what they have in the box «وش في راسك؟», then press «رتّبها لي».
 
 Never ask more than one question before building.
 

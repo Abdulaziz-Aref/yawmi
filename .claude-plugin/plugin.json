@@ -1,9 +1,18 @@
 {
   "name": "yawmi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "فضفض باللي في راسك، ويطلع لك تطبيق لمهام يومك تشطب منه، مع نتيجتك اليومية والأسبوعية والشهرية. Turns a brain dump into an interactive daily task app with results per day, week and month.",
-  "author": { "name": "Sawalif AI", "url": "https://www.instagram.com/sawalif_ai/" },
+  "author": {
+    "name": "Sawalif AI",
+    "url": "https://www.instagram.com/sawalif_ai/"
+  },
   "homepage": "https://github.com/Abdulaziz-Aref/yawmi",
   "license": "MIT",
-  "keywords": ["tasks", "daily-planner", "todo", "arabic", "productivity"]
+  "keywords": [
+    "tasks",
+    "daily-planner",
+    "todo",
+    "arabic",
+    "productivity"
+  ]
 }
