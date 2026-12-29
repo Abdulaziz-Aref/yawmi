@@ -1,0 +1,14 @@
+{
+  "name": "yawmi",
+  "owner": {
+    "name": "Sawalif AI"
+  },
+  "plugins": [
+    {
+      "name": "yawmi",
+      "source": "./",
+      "description": "Turn a brain dump into an interactive daily task app, in Arabic."
+    }
+  ],
+  "description": "يومي: تطبيق مهام يومية من سوالف AI. An interactive daily task app for Claude."
+}
